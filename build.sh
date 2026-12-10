@@ -5,7 +5,7 @@ export DEBIAN_FRONTEND=noninteractive
 
 echo "=== FeatherOS ISO Builder (Debian Bookworm) ==="
 apt-get update
-apt-get install -y --no-install-recommends \
+apt-get install -y \
   live-build \
   debootstrap \
   squashfs-tools \
@@ -16,7 +16,14 @@ apt-get install -y --no-install-recommends \
   grub-efi-amd64-bin \
   mtools \
   dosfstools \
-  ca-certificates
+  ca-certificates \
+  cpio \
+  xz-utils \
+  zstd \
+  rsync \
+  wget \
+  kmod \
+  procps
 
 chmod +x config/hooks/live/*.hook.chroot || true
 chmod +x config/includes.chroot/usr/local/bin/* || true
@@ -28,7 +35,6 @@ lb config \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --archive-areas "main contrib non-free non-free-firmware" \
-  --debian-installer live \
   --iso-application "FeatherOS" \
   --iso-publisher "FeatherOS Project" \
   --iso-volume "FEATHEROS_1_0" \
