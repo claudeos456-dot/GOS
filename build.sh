@@ -3,7 +3,7 @@ set -euo pipefail
 
 export DEBIAN_FRONTEND=noninteractive
 
-echo "=== FeatherOS ISO Builder (Debian Bookworm) ==="
+echo "=== FeatherOS ISO Builder (Debian Bookworm - Low RAM & Storage Optimized) ==="
 apt-get update
 apt-get install -y \
   live-build \
@@ -35,6 +35,7 @@ lb config \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --archive-areas "main contrib non-free non-free-firmware" \
+  --apt-recommends false \
   --iso-application "FeatherOS" \
   --iso-publisher "FeatherOS Project" \
   --iso-volume "FEATHEROS_1_0" \

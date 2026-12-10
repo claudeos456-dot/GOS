@@ -1,8 +1,12 @@
 #!/bin/sh
 set -e
 
-chmod +x /usr/local/bin/featheros-compositor /usr/local/bin/featheros-setup || true
+chmod +x /usr/local/bin/featheros-compositor /usr/local/bin/featheros-setup /usr/local/bin/featheros-dock-settings || true
 systemctl enable NetworkManager || true
 systemctl enable open-vm-tools || true
+systemctl enable zramswap || true
+systemctl disable apt-daily.timer apt-daily-upgrade.timer man-db.timer || true
+
 gtk-update-icon-cache -f /usr/share/icons/hicolor || true
+update-desktop-database /usr/share/applications || true
 update-alternatives --set x-www-browser /usr/bin/firefox-esr || true

@@ -1,4 +1,4 @@
-# Core System & Live Boot
+# Core System & Live Boot (Optimized for 256MB RAM & 6GB Storage)
 live-boot
 live-config
 live-config-systemd
@@ -6,10 +6,12 @@ sudo
 systemd-sysv
 dbus-x11
 policykit-1
+zram-tools
 
-# Desktop Environment (XFCE4 + Frosted Glass Compositor)
+# Desktop Environment (Lightweight XFCE4 + Safe Compositor)
 xorg
 xserver-xorg-video-vmware
+xserver-xorg-input-all
 open-vm-tools
 open-vm-tools-desktop
 lightdm
@@ -23,6 +25,7 @@ xfce4-pulseaudio-plugin
 xfdesktop4
 xfwm4
 picom
+mesa-utils
 
 # Networking (Wi-Fi & Ethernet)
 network-manager
@@ -33,29 +36,35 @@ iw
 rfkill
 firmware-linux-free
 
-# Audio (PipeWire)
+# Audio (Lightweight PulseAudio/PipeWire)
 pipewire-audio
 wireplumber
 pavucontrol
 
-# Default Debian Browser & Apps
+# Default Debian Browser & Lightweight Apps
 firefox-esr
 thunar
-thunar-archive-plugin
-file-roller
 xfce4-terminal
 mousepad
 ristretto
-evince
-rhythmbox
 xfce4-taskmanager
 galculator
 
-# First-Boot Setup Screen & Theming
+# OS Installer Support (Calamares + Disk/GRUB Tools)
+calamares
+calamares-settings-debian
+grub-pc-bin
+grub-efi-amd64-bin
+dosfstools
+e2fsprogs
+parted
+
+# Setup, Customizer & Icons
 python3
 python3-gi
 gir1.2-gtk-3.0
 papirus-icon-theme
 fonts-inter
-fonts-noto-color-emoji
 adwaita-icon-theme
+desktop-file-utils
+xdg-utils

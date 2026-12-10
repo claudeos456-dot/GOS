@@ -1,0 +1,4 @@
+# Enable zstd compressed RAM swap (doubles effective usable memory on 256MB RAM)
+ALGO=zstd
+PERCENT=100
+PRIORITY=100

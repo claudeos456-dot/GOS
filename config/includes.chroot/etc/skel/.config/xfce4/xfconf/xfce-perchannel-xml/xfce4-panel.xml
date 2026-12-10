@@ -8,7 +8,7 @@
       <property name="position-locked" type="bool" value="true"/>
       <property name="length" type="double" value="100.0"/>
       <property name="length-adjust" type="bool" value="false"/>
-      <property name="size" type="uint" value="52"/>
+      <property name="size" type="uint" value="48"/>
       <property name="icon-size" type="uint" value="20"/>
       <property name="nrows" type="uint" value="1"/>
       <property name="mode" type="uint" value="0"/>
@@ -54,12 +54,12 @@
     </property>
     <property name="plugin-6" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="rhythmbox.desktop"/>
+        <value type="string" value="xfce-settings-manager.desktop"/>
       </property>
     </property>
     <property name="plugin-7" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="xfce-settings-manager.desktop"/>
+        <value type="string" value="calamares.desktop"/>
       </property>
     </property>
     <property name="plugin-8" type="string" value="tasklist">
@@ -83,7 +83,7 @@
     <property name="plugin-13" type="string" value="pulseaudio"/>
     <property name="plugin-14" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="featheros-setup.desktop"/>
+        <value type="string" value="featheros-dock-settings.desktop"/>
       </property>
     </property>
   </property>

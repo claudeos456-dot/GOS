@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
+# Use GLX only if hardware 3D acceleration works, otherwise safe xrender without dual_kawase
 if glxinfo >/dev/null 2>&1; then
   exec picom --config /etc/xdg/picom.conf --backend glx
 else
-  exec picom --config /etc/xdg/picom.conf --backend xrender
+  exec picom --backend xrender --corner-radius 14 --shadow --shadow-opacity 0.18
 fi
