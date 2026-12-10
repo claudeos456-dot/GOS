@@ -1,60 +1,74 @@
-/* FeatherOS Single Unified Frosted-Glass Floating Bottom Dock */
+/* Outer panel window is transparent so inner box floats cleanly above bottom edge */
+window.xfce4-panel,
 .xfce4-panel {
-    background-color: rgba(255, 255, 255, 0.72);
+    background: transparent;
+    background-color: transparent;
     background-image: none;
-    border-radius: 16px;
-    border: 1px solid rgba(255, 255, 255, 0.72);
-    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.14);
-    color: #1e293b;
-    padding: 0 10px;
+    border: none;
+    box-shadow: none;
 }
 
+/* Floating frosted-glass pill inside the transparent panel */
+.xfce4-panel > box {
+    background-color: rgba(255, 255, 255, 0.76);
+    background-image: none;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.80);
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.14);
+    margin: 2px 14px 10px 14px;
+    padding: 0 10px;
+    color: #1e293b;
+}
+
+/* Strip all Adwaita button boxes/islands/borders from every dock & tray icon */
 .xfce4-panel widget,
 .xfce4-panel box,
 .xfce4-panel .tasklist,
 .xfce4-panel .launcher,
 .xfce4-panel .systray,
-.xfce4-panel #systray-11,
-.xfce4-panel #clock-button,
-.xfce4-panel #pulseaudio-button,
-.xfce4-panel #xfce4-power-manager-plugin {
-    background-color: transparent;
-    background-image: none;
-    border: none;
-    box-shadow: none;
-    margin: 0;
-    padding: 0;
-}
-
-.xfce4-panel button,
-.xfce4-panel .tasklist button {
-    background-color: transparent;
-    background-image: none;
-    border: none;
-    box-shadow: none;
-    border-radius: 10px;
-    margin: 2px 1px;
-    padding: 2px 4px;
-    min-width: 0;
-    min-height: 0;
-    color: #1e293b;
-    transition: background-color 140ms ease;
-}
-
-/* Keep right-side status icons (clock, wifi, battery, volume) compact and together */
+.xfce4-panel #whiskermenu-button,
 .xfce4-panel #clock-button,
 .xfce4-panel #pulseaudio-button,
 .xfce4-panel #xfce4-power-manager-plugin,
-.xfce4-panel .systray button {
-    padding: 2px 3px;
-    margin: 0;
+.xfce4-panel .systray button,
+.xfce4-panel button,
+.xfce4-panel button.flat,
+.xfce4-panel button.toggle,
+.xfce4-panel .tasklist button {
+    background: transparent;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    border-image: none;
+    box-shadow: none;
+    outline: none;
     min-width: 0;
     min-height: 0;
+    color: #1e293b;
+}
+
+.xfce4-panel button,
+.xfce4-panel #whiskermenu-button,
+.xfce4-panel #clock-button,
+.xfce4-panel #pulseaudio-button,
+.xfce4-panel #xfce4-power-manager-plugin,
+.xfce4-panel .systray button,
+.xfce4-panel .tasklist button {
+    border-radius: 10px;
+    margin: 2px 1px;
+    padding: 3px 5px;
+    transition: background-color 140ms ease;
 }
 
 .xfce4-panel button:hover,
+.xfce4-panel #whiskermenu-button:hover,
+.xfce4-panel #clock-button:hover,
+.xfce4-panel #pulseaudio-button:hover,
+.xfce4-panel #xfce4-power-manager-plugin:hover,
+.xfce4-panel .systray button:hover,
 .xfce4-panel .tasklist button:hover {
     background-color: rgba(15, 23, 42, 0.08);
+    background-image: none;
     border: none;
     box-shadow: none;
 }
@@ -63,19 +77,20 @@
 .xfce4-panel button:active,
 .xfce4-panel .tasklist button:checked {
     background-color: rgba(59, 130, 246, 0.14);
-    border-bottom: 2px solid #3b82f6;
+    background-image: none;
+    box-shadow: inset 0 -2px 0 #3b82f6;
 }
 
 /* Modern Frosted-Glass Whisker Start Menu */
 #whiskermenu-window {
-    background-color: rgba(248, 250, 252, 0.84);
+    background-color: rgba(248, 250, 252, 0.86);
     border-radius: 18px;
     border: 1px solid rgba(255, 255, 255, 0.78);
     color: #0f172a;
 }
 
 #whiskermenu-window entry {
-    background-color: rgba(255, 255, 255, 0.90);
+    background-color: rgba(255, 255, 255, 0.92);
     border-radius: 12px;
     border: 1px solid rgba(148, 163, 184, 0.35);
     padding: 6px 12px;
@@ -99,7 +114,9 @@
 #whiskermenu-window button {
     border-radius: 10px;
     background-color: transparent;
+    background-image: none;
     border: none;
+    box-shadow: none;
     color: #1e293b;
 }
 
