@@ -1,0 +1,42 @@
+name: Build FeatherOS ISO
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Free up disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android || true
+
+      - name: Build FeatherOS ISO in Debian Bookworm container
+        run: |
+          docker run --privileged --rm \
+            -v "${{ github.workspace }}:/build" \
+            -w /build \
+            debian:bookworm \
+            bash -c "chmod +x build.sh && ./build.sh"
+
+      - name: Upload FeatherOS ISO Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FeatherOS-1.0-amd64.iso
+          path: FeatherOS-1.0-amd64.iso
+          retention-days: 30
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0-build-${{ github.run_number }}
+          name: FeatherOS 1.0 (Build ${{ github.run_number }})
+          files: FeatherOS-1.0-amd64.iso
