@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+chmod +x /usr/local/bin/featheros-compositor /usr/local/bin/featheros-setup || true
+systemctl enable NetworkManager || true
+systemctl enable open-vm-tools || true
+gtk-update-icon-cache -f /usr/share/icons/hicolor || true
+update-alternatives --set x-www-browser /usr/bin/firefox-esr || true

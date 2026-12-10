@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=FeatherOS First-Boot Setup
+Exec=/usr/local/bin/featheros-setup
+OnlyShowIn=XFCE;
+X-GNOME-Autostart-enabled=true

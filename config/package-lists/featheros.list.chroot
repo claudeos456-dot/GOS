@@ -1,0 +1,61 @@
+# Core System & Live Boot
+live-boot
+live-config
+live-config-systemd
+sudo
+systemd-sysv
+dbus-x11
+policykit-1
+
+# Desktop Environment (XFCE4 + Frosted Glass Compositor)
+xorg
+xserver-xorg-video-vmware
+open-vm-tools
+open-vm-tools-desktop
+lightdm
+lightdm-gtk-greeter
+xfce4-session
+xfce4-panel
+xfce4-settings
+xfce4-whiskermenu-plugin
+xfce4-power-manager
+xfce4-pulseaudio-plugin
+xfdesktop4
+xfwm4
+picom
+
+# Networking (Wi-Fi & Ethernet)
+network-manager
+network-manager-gnome
+wpasupplicant
+wireless-tools
+iw
+rfkill
+firmware-linux-free
+
+# Audio (PipeWire)
+pipewire-audio
+wireplumber
+pavucontrol
+
+# Default Debian Browser & Apps
+firefox-esr
+thunar
+thunar-archive-plugin
+file-roller
+xfce4-terminal
+mousepad
+ristretto
+evince
+rhythmbox
+xfce4-taskmanager
+galculator
+
+# First-Boot Setup Screen & Theming
+python3
+python3-gi
+gir1.2-gtk-3.0
+papirus-icon-theme
+fonts-inter
+fonts-noto-color-emoji
+adwaita-icon-theme

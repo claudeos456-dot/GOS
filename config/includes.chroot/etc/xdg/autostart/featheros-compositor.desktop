@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=FeatherOS Compositor
+Exec=/usr/local/bin/featheros-compositor
+OnlyShowIn=XFCE;
+X-GNOME-Autostart-enabled=true

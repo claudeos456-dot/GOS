@@ -1,0 +1,9 @@
+PRETTY_NAME="FeatherOS 1.0 (Bookworm)"
+NAME="FeatherOS"
+VERSION_ID="1.0"
+VERSION="1.0 (Bookworm)"
+VERSION_CODENAME=bookworm
+ID=featheros
+ID_LIKE=debian
+HOME_URL="https://github.com/claudeos456-dot/GOS"
+SUPPORT_URL="https://github.com/claudeos456-dot/GOS/issues"

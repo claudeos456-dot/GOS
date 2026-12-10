@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+if glxinfo >/dev/null 2>&1; then
+  exec picom --config /etc/xdg/picom.conf --backend glx
+else
+  exec picom --config /etc/xdg/picom.conf --backend xrender
+fi

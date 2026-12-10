@@ -1,0 +1,29 @@
+.xfce4-panel {
+    background-color: rgba(255, 255, 255, 0.72);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    color: #1e293b;
+    padding: 2px 8px;
+}
+
+.xfce4-panel button {
+    border-radius: 12px;
+    margin: 2px 3px;
+    padding: 4px 6px;
+    transition: all 150ms ease;
+    color: #1e293b;
+}
+
+.xfce4-panel button:hover {
+    background-color: rgba(255, 255, 255, 0.55);
+}
+
+.xfce4-panel button:checked,
+.xfce4-panel button:active {
+    background-color: rgba(59, 130, 246, 0.16);
+    border-bottom: 3px solid #3b82f6;
+}
+
+menu, .menu, .csd decoration {
+    border-radius: 14px;
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#c9dfee"/>
+      <stop offset="45%" stop-color="#e3ebf3"/>
+      <stop offset="80%" stop-color="#f3e6da"/>
+      <stop offset="100%" stop-color="#efe0d3"/>
+    </linearGradient>
+    <linearGradient id="dune1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4e3ef"/>
+      <stop offset="55%" stop-color="#b9cce0"/>
+      <stop offset="100%" stop-color="#9cb4cf"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e6d8"/>
+      <stop offset="50%" stop-color="#e3d5cc"/>
+      <stop offset="100%" stop-color="#b8c7dc"/>
+    </linearGradient>
+    <linearGradient id="dune3" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#cbd6e8"/>
+      <stop offset="50%" stop-color="#b2bfd8"/>
+      <stop offset="100%" stop-color="#93a5c7"/>
+    </linearGradient>
+    <linearGradient id="dune4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7ebe0"/>
+      <stop offset="45%" stop-color="#e4d9d5"/>
+      <stop offset="100%" stop-color="#c7d8ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <path d="M0,620 C320,540 620,610 910,575 C1180,542 1520,635 1920,585 L1920,1080 L0,1080 Z" fill="url(#dune1)" opacity="0.88"/>
+  <path d="M520,760 C920,720 1280,605 1480,610 C1660,614 1800,670 1920,685 L1920,1080 L520,1080 Z" fill="url(#dune3)" opacity="0.92"/>
+  <path d="M0,635 C260,625 560,730 890,785 C1160,830 1420,860 1920,820 L1920,1080 L0,1080 Z" fill="url(#dune2)" opacity="0.95"/>
+  <path d="M0,925 C420,895 790,775 1180,715 C1490,668 1740,685 1920,725 L1920,1080 L0,1080 Z" fill="url(#dune4)"/>
+</svg>

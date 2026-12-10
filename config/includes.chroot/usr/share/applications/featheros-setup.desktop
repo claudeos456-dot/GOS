@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=FeatherOS Setup
+Comment=Configure FeatherOS network and user profile
+Exec=/usr/local/bin/featheros-setup --force
+Icon=featheros-logo
+Terminal=false
+Type=Application
+Categories=System;Settings;
