@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Minimalist dark brown feather silhouette matching user's uploaded start button icon -->
+  <g fill="#3a2113">
+    <!-- Main feather body with realistic notches -->
+    <path d="M174,48
+             C156,48 134,62 115,84
+             L111,96 L104,97
+             C95,109 88,123 84,136
+             L76,133 L82,144 L73,142 L80,152 L71,153 L81,160 L74,165 L84,167
+             L70,204 L76,207 L93,168
+             L101,175 L99,167 L107,173 L103,164
+             C118,162 134,151 146,134
+             L134,132 L149,128
+             C158,115 166,99 171,84
+             L156,87 L173,77
+             C177,64 178,53 174,48 Z"/>
+  </g>
+  <!-- Crisp white central quill shaft & subtle inner vane cuts -->
+  <g stroke="#ffffff" stroke-linecap="round" fill="none">
+    <path d="M84,174 Q118,112 162,64" stroke-width="4.5"/>
+    <path d="M108,136 L132,126" stroke-width="2.5"/>
+    <path d="M114,126 L135,119" stroke-width="2.2"/>
+  </g>
+</svg>

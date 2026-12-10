@@ -4,11 +4,13 @@
   <property name="panels" type="array">
     <value type="int" value="1"/>
     <property name="panel-1" type="empty">
-      <property name="position" type="string" value="p=8;x=960;y=1044"/>
+      <property name="position" type="string" value="p=8;x=960;y=1048"/>
       <property name="length" type="double" value="98.0"/>
       <property name="length-adjust" type="bool" value="false"/>
-      <property name="size" type="uint" value="48"/>
-      <property name="icon-size" type="uint" value="28"/>
+      <property name="size" type="uint" value="40"/>
+      <property name="icon-size" type="uint" value="20"/>
+      <property name="nrows" type="uint" value="1"/>
+      <property name="mode" type="uint" value="0"/>
       <property name="background-style" type="uint" value="0"/>
       <property name="plugin-ids" type="array">
         <value type="int" value="1"/>
@@ -30,7 +32,7 @@
   </property>
   <property name="plugins" type="empty">
     <property name="plugin-1" type="string" value="whiskermenu">
-      <property name="button-icon" type="string" value="featheros-logo"/>
+      <property name="button-icon" type="string" value="featheros-start"/>
       <property name="show-button-title" type="bool" value="false"/>
     </property>
     <property name="plugin-2" type="string" value="separator">
@@ -66,6 +68,7 @@
       <property name="show-labels" type="bool" value="false"/>
       <property name="grouping" type="uint" value="1"/>
       <property name="flat-buttons" type="bool" value="true"/>
+      <property name="show-handle" type="bool" value="false"/>
     </property>
     <property name="plugin-9" type="string" value="separator">
       <property name="expand" type="bool" value="true"/>
