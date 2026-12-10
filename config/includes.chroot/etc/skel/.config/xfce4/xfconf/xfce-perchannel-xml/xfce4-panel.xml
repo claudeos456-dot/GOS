@@ -31,10 +31,7 @@
     </property>
   </property>
   <property name="plugins" type="empty">
-    <property name="plugin-1" type="string" value="whiskermenu">
-      <property name="button-icon" type="string" value="featheros-start"/>
-      <property name="show-button-title" type="bool" value="false"/>
-    </property>
+    <property name="plugin-1" type="string" value="whiskermenu"/>
     <property name="plugin-2" type="string" value="separator">
       <property name="expand" type="bool" value="true"/>
       <property name="style" type="uint" value="0"/>
@@ -78,7 +75,8 @@
       <property name="digital-format" type="string" value="%H:%M"/>
     </property>
     <property name="plugin-11" type="string" value="systray">
-      <property name="square-icons" type="bool" value="true"/>
+      <property name="square-icons" type="bool" value="false"/>
+      <property name="size-max" type="uint" value="18"/>
     </property>
     <property name="plugin-12" type="string" value="power-manager-plugin"/>
     <property name="plugin-13" type="string" value="pulseaudio"/>

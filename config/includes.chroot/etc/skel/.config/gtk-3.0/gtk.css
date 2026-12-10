@@ -3,16 +3,21 @@
     background-color: rgba(255, 255, 255, 0.72);
     background-image: none;
     border-radius: 16px;
-    border: 1px solid rgba(255, 255, 255, 0.70);
+    border: 1px solid rgba(255, 255, 255, 0.72);
     box-shadow: 0 6px 24px rgba(15, 23, 42, 0.14);
     color: #1e293b;
-    padding: 0 8px;
+    padding: 0 10px;
 }
 
 .xfce4-panel widget,
 .xfce4-panel box,
 .xfce4-panel .tasklist,
-.xfce4-panel .launcher {
+.xfce4-panel .launcher,
+.xfce4-panel .systray,
+.xfce4-panel #systray-11,
+.xfce4-panel #clock-button,
+.xfce4-panel #pulseaudio-button,
+.xfce4-panel #xfce4-power-manager-plugin {
     background-color: transparent;
     background-image: none;
     border: none;
@@ -30,10 +35,21 @@
     border-radius: 10px;
     margin: 2px 1px;
     padding: 2px 4px;
-    min-width: 26px;
-    min-height: 26px;
+    min-width: 0;
+    min-height: 0;
     color: #1e293b;
     transition: background-color 140ms ease;
+}
+
+/* Keep right-side status icons (clock, wifi, battery, volume) compact and together */
+.xfce4-panel #clock-button,
+.xfce4-panel #pulseaudio-button,
+.xfce4-panel #xfce4-power-manager-plugin,
+.xfce4-panel .systray button {
+    padding: 2px 3px;
+    margin: 0;
+    min-width: 0;
+    min-height: 0;
 }
 
 .xfce4-panel button:hover,
@@ -48,6 +64,47 @@
 .xfce4-panel .tasklist button:checked {
     background-color: rgba(59, 130, 246, 0.14);
     border-bottom: 2px solid #3b82f6;
+}
+
+/* Modern Frosted-Glass Whisker Start Menu */
+#whiskermenu-window {
+    background-color: rgba(248, 250, 252, 0.84);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    color: #0f172a;
+}
+
+#whiskermenu-window entry {
+    background-color: rgba(255, 255, 255, 0.90);
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    padding: 6px 12px;
+    color: #0f172a;
+}
+
+#whiskermenu-window treeview,
+#whiskermenu-window iconview {
+    background-color: transparent;
+    border-radius: 12px;
+    color: #1e293b;
+}
+
+#whiskermenu-window treeview:selected,
+#whiskermenu-window iconview:selected {
+    background-color: rgba(59, 130, 246, 0.18);
+    color: #1d4ed8;
+    border-radius: 10px;
+}
+
+#whiskermenu-window button {
+    border-radius: 10px;
+    background-color: transparent;
+    border: none;
+    color: #1e293b;
+}
+
+#whiskermenu-window button:hover {
+    background-color: rgba(15, 23, 42, 0.07);
 }
 
 menu, .menu, .csd decoration {
